@@ -1,5 +1,5 @@
-document.addEventListener("DOMContentLoaded", () => {
-  const addButton = document.getElementById("add-task-btn");
+document.addEventListener("DOMContentLoaded", (event) => {
+  const addButton = document.getElementById("Add Task");
   const taskInput = document.getElementById("task-input");
   const taskList = document.getElementById("task-list");
 
