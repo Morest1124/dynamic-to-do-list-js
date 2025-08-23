@@ -52,6 +52,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // Append the remove button to the li element
     li.appendChild(removeBtn);
+
     // Append the li to taskList
     taskList.appendChild(li);
 
@@ -63,9 +64,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     // Clear the task input field
-    taskInput.value = "";
-
-    // Clear the input field
     taskInput.value = "";
   }
 
